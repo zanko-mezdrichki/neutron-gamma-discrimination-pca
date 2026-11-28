@@ -28,6 +28,9 @@ Estimates the probability of wrong particle identification ($P_w$) at the valley
 * **Signal Compression:** Projects waveforms onto the top $p$ eigenvectors ($p \in [1, 101]$) to evaluate waveform reconstruction error, retained variance ($I_{\text{ratio}}$), and the impact of compression on $P_w$.
 * **Gate-Free Discrimination:** Normalizes pulses by their total energy ($x_{\text{best}}$) so signals differ only in shape, demonstrating that the first principal component ($P_1$) separates neutrons and photons without requiring time gates.
 
+### 5. Results
+All generated charts can be viewed in the 'results' folder.
+
 ## Requirements & Usage
 
 * **Software:** GNU Octave (recommended, uses `rows()`, `columns()`, `printf()`, and `endif`/`endfor` syntax) or MATLAB (requires minor syntax adjustments).
