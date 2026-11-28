@@ -1,0 +1,13 @@
+# Octave / MATLAB temporary & workspace files
+octave-workspace
+octave-core
+*.asv
+*.m~
+*.mat
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*~
+*.swp
